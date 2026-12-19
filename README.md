@@ -1,6 +1,6 @@
 # Naveen Kumar Veerapalli
 
-Software engineer at IUDX and open-source maintainer with [DataKaveri](https://github.com/datakaveri). I build services that move large datasets into shared storage and provision GPU notebooks for researchers.
+Senior Software Engineer at the Centre of Data for Public Good (CDPG), IISc Bangalore, and open-source maintainer with [DataKaveri](https://github.com/datakaveri). I build services that move large datasets into shared storage and provision GPU notebooks for researchers.
 
 ## [Files Connect API](https://github.com/datakaveri/files-connect-api) · Maintainer
 
@@ -28,6 +28,8 @@ The [Maharashtra Agriculture Data Exchange (MahaAgX)](https://mahaagx.maharashtr
 Commit counts include work recorded under my full name and GitHub username. Pull request counts cover all branches.
 
 ## Contact
+
+[Portfolio](https://naveenvicky.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/naveenvicky/)
 
 - 📱 **Phone**: +91 9505444749 (WhatsApp available)
 - 📧 **Email**: [naveenvicky770@gmail.com](mailto:naveenvicky770@gmail.com)
